@@ -122,6 +122,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "LADDER",
+        "description": "LADDER — orange-red gradient step face, CMF remake\nGoing down from the orange-red at the top, each layer is deeper than the one above, all the way down to dark brown at the bottom — eight layers in all, with white hours and orange minutes set inside. On screen-on, the color lights up layer by layer from top to bottom, then slowly fades back to how it was. A remake of CMF Ladder.\nCurrently supports Xiaomi Smart Band 9 / 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: added a REDMI Watch 6 version\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "グラデーションの階段 LADDER",
+        "description": "LADDER — オレンジレッドのグラデーション階段文字盤、CMF リメイク\n一番上のオレンジレッドから下へ、一段ごとに色が深くなり、一番下の濃い茶色まで沈んでいきます。全部で八段、その中に白い時と、オレンジの分が置かれています。画面点灯時は色が上から下へ一段ずつ明るくなり、ゆっくりと元の姿に戻ります。CMF Ladder のリメイクです。\n現在 Xiaomi Smart Band 9 / 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6 に対応しています\n更新：REDMI Watch 6 版を追加しました\nAstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
